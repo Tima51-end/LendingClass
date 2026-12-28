@@ -1,12 +1,27 @@
-# React + Vite
+# LendingClass
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A public demo copy of a commercial landing page originally built for paid advertising campaigns and client lead generation. Sensitive production credentials, live API keys, and private client data have been removed or mocked for portfolio showcase.
 
-Currently, two official plugins are available:
+**Live Demo:** [lending-class.vercel.app](https://lending-class.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## About the Project
+This project was designed to receive and convert ad traffic with fast load times, clear calls to action, and full mobile responsiveness. In the original production build, the frontend connected directly to external APIs to automate lead processing, notifications, and conversion tracking.
 
-## Expanding the ESLint configuration
+## Key Features
+- **Conversion-Oriented Structure:** Clear sections and prominent CTAs optimized for incoming ad traffic.
+- **Fully Responsive:** Built to work smoothly across mobile phones, tablets, and desktop screens.
+- **API Integrations (Production):** Originally wired up to external APIs for automated form submissions, notifications, and analytics tracking.
+- **Safe Demo Mode:** All private endpoints and API keys are stripped/stubbed in this public version so the layout and UI can be previewed freely.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+- React
+- TypeScript & JavaScript
+- Vercel (Hosting & Deployment)
+
+## Local Setup
+
+```bash
+git clone [https://github.com/Tima51-end/LendingClass.git](https://github.com/Tima51-end/LendingClass.git)
+cd LendingClass
+npm install
+npm run dev
